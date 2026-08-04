@@ -1,13 +1,6 @@
-w3lib==2.1.2
-beautifulsoup4==4.12.3
-imageio==2.33.1
-imageio-ffmpeg==0.4.9
-importlib-metadata==7.0.1
-telethon
-requests==2.31.0
-requests-html==0.10.0
-requests-random-user-agent==2023.2.15
-TgCrypto==1.2.5
-aiohttp==3.9.3
+motor>=3.3.0
+telethon>=1.36.0
+python-dotenv>=1.0.0
+cryptg>=0.4.0
 Quart
 dotenv
